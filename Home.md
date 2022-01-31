@@ -38,28 +38,28 @@
 
 2.1. implementar al menos un validators mas por campo en la pagina de registro o login 
 
-![validators](https://lh4.googleusercontent.com/Leiy7zPX6y179VmsGK1uQb18boeOgT-HYphSyu-dqpfchrK11TfS7533toQxrl5EVYJdtHZRFBn1Fdfo3FrE=w743-h697)
-![validators](https://lh3.googleusercontent.com/dCVVApgCg0XBwmVHoBTHLrwo-n-dDxBKYyDEDkBE1QFEg_OCJVEAj0ar8ECgfew3fzHANQ_UuC0q77Fgow0X=w743-h697)
+![validators](https://scontent.fctg2-1.fna.fbcdn.net/v/t39.30808-6/272930329_1656806661348935_1056747804938962967_n.jpg?_nc_cat=102&ccb=1-5&_nc_sid=730e14&_nc_ohc=odt2ACWXGRkAX8iAll6&_nc_ht=scontent.fctg2-1.fna&oh=00_AT8278dGhrT_6Gvuiu6MGVv_aNr-Xr6nvzvnnNQMr5FigQ&oe=61FDB27F)
+![validators](https://scontent.fctg2-1.fna.fbcdn.net/v/t39.30808-6/272896133_1656806651348936_8665910024796496867_n.jpg?_nc_cat=107&ccb=1-5&_nc_sid=730e14&_nc_ohc=djtukjcJPv8AX_NAJ7g&_nc_ht=scontent.fctg2-1.fna&oh=00_AT8lg0EgNNanrO7eI2nq2yj51xnG3xwUxvPldUFBaLW9LQ&oe=61FD2F3A)
 
-2.2. mejorar la presentacion de los errores
+2.2. mejorar la presentación de los errores
 
-![errores](https://lh3.googleusercontent.com/htlGAU82Wf10nByZJzsiFaucaPSOx-XTJqa32LAABFKXvAXmiK5Gt6HSOEaWuWqt08prc-nNyKCove4eCVVc=w743-h697)
+![errores](https://scontent.fctg2-1.fna.fbcdn.net/v/t39.30808-6/272963031_1656807118015556_5768878123288510555_n.jpg?_nc_cat=108&ccb=1-5&_nc_sid=730e14&_nc_ohc=JQ8qHTw-byIAX9q1JsE&_nc_ht=scontent.fctg2-1.fna&oh=00_AT-z3Hrz7qZy2jd_7Be0-dbp88dwWdz4FAW-i-TkrCsqAw&oe=61FE0499)
 
 2.3. configurar mensajes de error en el registro (los textos coincidan con el error)
 
-![errores](https://lh5.googleusercontent.com/g32kS6XPxGV7Hpa8zzK160uQOjOE9gYWsUz9v0aakZ2zEMrDt_-aiVUNzRGJr04k24Q8fiM_Xs660NolsFyA=w743-h697)
+![errores](https://scontent.fctg2-1.fna.fbcdn.net/v/t39.30808-6/273178153_1656808014682133_847803911735949386_n.jpg?_nc_cat=102&ccb=1-5&_nc_sid=730e14&_nc_ohc=QxwrtTJajfYAX8eg4pg&_nc_ht=scontent.fctg2-1.fna&oh=00_AT9XVRE3IMvIpSQJWH6WZ0lw34CQ7sw1qNFDX-L0pFG7Qg&oe=61FDBC40)
 
 2.4. añadir la logica de mensajes de error en registro tal cual como en login
 
-![logica](https://lh4.googleusercontent.com/_iYjT67tUgqGuNRJBY3Ly-W9ReQ3ycrREYmAcAyEQXozYaAx-sogiant8UITlj59uTjofYfwQTRmFYHZTsBw=w743-h697)
-![logica2](https://lh6.googleusercontent.com/c3i8igC4HXwaKs6DBqjcsv47czdyKj-6n3xDTch4qLusMA5qsYYVmluKgtzv__N4VoSGW9N8LqbeJDjbCVfj=w743-h697)
+![logica](https://scontent.fctg2-1.fna.fbcdn.net/v/t39.30808-6/273148699_1656808311348770_8369538207255440825_n.jpg?_nc_cat=109&ccb=1-5&_nc_sid=730e14&_nc_ohc=nUC1u-8J4QMAX9Uq_MA&_nc_ht=scontent.fctg2-1.fna&oh=00_AT_96YOZ2NYjOIeBP0HF5__Gw03u37MiBFUbhzO6mhzZ1g&oe=61FCFFB8)
+![logica2](https://scontent.fctg2-1.fna.fbcdn.net/v/t39.30808-6/273112575_1656808321348769_3245515094738382352_n.jpg?_nc_cat=101&ccb=1-5&_nc_sid=730e14&_nc_ohc=PyOgDszxyhQAX80DtTD&tn=HDYWc24-Vpv0SNdm&_nc_ht=scontent.fctg2-1.fna&oh=00_AT9g8JCZCiBEaJSayz6G-jW0a3-T-jOwvp_03ckIygbSxg&oe=61FCDDA0)
 
 2.5. mejorar la vista de registro
 
-![Vista](https://lh6.googleusercontent.com/sVxnBIA8GO3zC5kh-VAejG3Fvi2luCKUAYjAq4NfjkrqD1HlfugZdrUA-ia4w6VdHQQsYB7KbIsR5B-AjK3t=w743-h697)
+![Vista](https://scontent.fctg2-1.fna.fbcdn.net/v/t39.30808-6/273001518_1656808804682054_4969489700207932387_n.jpg?_nc_cat=100&ccb=1-5&_nc_sid=730e14&_nc_ohc=MNdkDHj4LCYAX-fMUVv&_nc_ht=scontent.fctg2-1.fna&oh=00_AT95Lj68oDjVVHwn8rtYu8cPluMRmgYwPh_XJQ6ftm7t-w&oe=61FD73FB)
 
 2.6. decodificar la contraseña y hacer que funcione nuestro formulario
 
-![login](https://lh5.googleusercontent.com/MBHkS6N3lN97jrCbDhjw9vl7Cce6EjVpAuwznLaYsdHrKvkE3aY8tgDKCaSi6oPTebDk1HGaWSIjsTMhh-nG=w743-h697)
+![login](https://scontent.fctg2-1.fna.fbcdn.net/v/t39.30808-6/273049758_1656809181348683_3261577377188311884_n.jpg?_nc_cat=100&ccb=1-5&_nc_sid=730e14&_nc_ohc=wdijxMmIVuwAX8jEt65&_nc_ht=scontent.fctg2-1.fna&oh=00_AT_mBMFKg2NmDMteuiSkfeIIycLTPHn6T4r5nlQgfxCEyA&oe=61FE5ED7)
 
 3. Entrega del app completo con todos los estilo de cada pagina hechos
