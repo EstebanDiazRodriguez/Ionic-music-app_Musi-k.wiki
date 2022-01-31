@@ -1,0 +1,65 @@
+1. Primera Semana
+
+1.1. Modificar los estilos de los slides que creamos en clase para mejorar la interface de usuario.
+
+![slide1](https://lh4.googleusercontent.com/rNLaOzvDp-lz2SUGBo3LZP56tgee7HiL4-II50O3L1zU1FlK0lX4Eboc03LQfFwNaFlxzfNCdB4HcJUv8qUW=w1298-h697)
+![slide2](https://lh5.googleusercontent.com/ARfhKZQqGT01__GgiReByikyiJq0Ed4eBaPS6_EaC-YpS64HUFlh3Gh-HwtdnM-6P-xBjshdoY_9M7l9aiRP=w1298-h697)
+![slide3](https://lh6.googleusercontent.com/BIcHFRjG6A-JU6rgVGj_LibIup6ULSgptseOSA6rM-MIMPmndsVM51ulpXY1TrMOOV-Rtxf7lRbn-wv2wSsY=w743-h697)
+![slide4](https://lh4.googleusercontent.com/TJ1tE1YbXgoXqaQRDSD23VAjkxKsL6bGet51L_ocuat7d8YgqApiy_65uHjTctSJsSTBOL_JpQhSt4ERlxFx=w743-h697)
+
+1.2. Utilizar variables creadas de css tal y como vimos en clase que se encuentran en la ruta de theme/variables.scss 
+
+![variablescss](https://lh4.googleusercontent.com/057-N3VvIQ2kz39P1VUX8vKiFpkDtXN7w0pDWrLwAS9OnMYHocYD5kZCmqewXNCYbS9WovuFxq85AFlZXay2=w743-h697)
+![variablecss](https://lh3.googleusercontent.com/ZJn2hONgGxa2ybRQubDVa9ftK76PFPWmxNEerwTJVhbFfSSuMCEGJGH5cmZvGNQMxVTwf0s99ZuToq3OxNPI=w743-h697)
+
+1.3. Crear nuestras propias variables de estilos en el archivos de variables.scss
+
+![variablecreada](https://lh3.googleusercontent.com/29f4gjvZbMw1M4-v2FHqB5YkCn9h_acKaZEiBMWJJ5y12ExJgcLWneHIOMjDB3SJN6XuMKyCQ7MJZPnfTeQA=w743-h697)
+![implementacion](https://lh6.googleusercontent.com/4dkm7SHNZmCGkMTZsYZ2mBpsVTazDHPNBZYAUMLArKjlnAfigcqDea3vI6yjBur8yVsIhV0iz8dZ2M7qlgi3=w743-h697)
+
+1.4. Agregar un cuarto slide utilizando el método visto en clase de Slides dinámicos
+
+![slide4](https://lh5.googleusercontent.com/Q7YSw68T-728G5y1FRR3ZU2-n_fS5eiNUpCxzKoTNLoxLj5eeHpvE6DEabiJIP0J_WpP3Y0tN8V9dyxddijq=w743-h697)
+
+1.5. Modificar los estilos de nuestra pagina de home, mejorando la apariencia y experiencia de usuario.
+
+![homefeo:(](https://lh4.googleusercontent.com/-7CRtvhm9jQ_sG84CAIfZQnqrCJVdUCFIl3E-DqaXmXvGUFHdAAQE2dGYt_dvLB89nrbrma8vAyDs-1x4aiF=w743-h697)
+
+1.6. Diseñar un login utilizando los campos vistos en clase y agregar estilos para una buena apariencia.
+
+![login](https://lh3.googleusercontent.com/U5O2tSlWyDNNBo_NBxodkOoEckcURz7qkVj8x2Ucm8LtPm1i7zQXS0JqZtJ5dPplT-3KhKgWez7NrSDi1U9L=w743-h697)
+
+1.7. Utilizar al menos dos utilidades de css y tal como se vio en clase comentar estas en el código para identificarlas.
+
+![utilidadescss](https://lh3.googleusercontent.com/fcGrnMuPgKU-OqkpCLcyUnlM8EPWgEyBFWD2-RqSknyRFYzWfGKlpLBOIlUAL2n0FS8P5QJXxGlzP34XbLFP=w743-h697)
+![utilidad](https://lh3.googleusercontent.com/QwYg9YX_nv5XVwLVrL3uWJBszwNzXcTrI9QjVwnr2PRvR0QEoBytjTcp4A045ZBlpwtrtlNHAYI0yaZBUjku=w743-h697)
+
+2. Segunda Semana
+
+2.1. implementar al menos un validators mas por campo en la pagina de registro o login 
+
+![validators](https://lh4.googleusercontent.com/Leiy7zPX6y179VmsGK1uQb18boeOgT-HYphSyu-dqpfchrK11TfS7533toQxrl5EVYJdtHZRFBn1Fdfo3FrE=w743-h697)
+![validators](https://lh3.googleusercontent.com/dCVVApgCg0XBwmVHoBTHLrwo-n-dDxBKYyDEDkBE1QFEg_OCJVEAj0ar8ECgfew3fzHANQ_UuC0q77Fgow0X=w743-h697)
+
+2.2. mejorar la presentacion de los errores
+
+![errores](https://lh3.googleusercontent.com/htlGAU82Wf10nByZJzsiFaucaPSOx-XTJqa32LAABFKXvAXmiK5Gt6HSOEaWuWqt08prc-nNyKCove4eCVVc=w743-h697)
+
+2.3. configurar mensajes de error en el registro (los textos coincidan con el error)
+
+![errores](https://lh5.googleusercontent.com/g32kS6XPxGV7Hpa8zzK160uQOjOE9gYWsUz9v0aakZ2zEMrDt_-aiVUNzRGJr04k24Q8fiM_Xs660NolsFyA=w743-h697)
+
+2.4. añadir la logica de mensajes de error en registro tal cual como en login
+
+![logica](https://lh4.googleusercontent.com/_iYjT67tUgqGuNRJBY3Ly-W9ReQ3ycrREYmAcAyEQXozYaAx-sogiant8UITlj59uTjofYfwQTRmFYHZTsBw=w743-h697)
+![logica2](https://lh6.googleusercontent.com/c3i8igC4HXwaKs6DBqjcsv47czdyKj-6n3xDTch4qLusMA5qsYYVmluKgtzv__N4VoSGW9N8LqbeJDjbCVfj=w743-h697)
+
+2.5. mejorar la vista de registro
+
+![Vista](https://lh6.googleusercontent.com/sVxnBIA8GO3zC5kh-VAejG3Fvi2luCKUAYjAq4NfjkrqD1HlfugZdrUA-ia4w6VdHQQsYB7KbIsR5B-AjK3t=w743-h697)
+
+2.6. decodificar la contraseña y hacer que funcione nuestro formulario
+
+![login](https://lh5.googleusercontent.com/MBHkS6N3lN97jrCbDhjw9vl7Cce6EjVpAuwznLaYsdHrKvkE3aY8tgDKCaSi6oPTebDk1HGaWSIjsTMhh-nG=w743-h697)
+
+3. Entrega del app completo con todos los estilo de cada pagina hechos
