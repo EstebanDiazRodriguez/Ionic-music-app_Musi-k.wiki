@@ -23,16 +23,16 @@
 
 1.5. Modificar los estilos de nuestra pagina de home, mejorando la apariencia y experiencia de usuario.
 
-![homefeo:(](https://lh4.googleusercontent.com/-7CRtvhm9jQ_sG84CAIfZQnqrCJVdUCFIl3E-DqaXmXvGUFHdAAQE2dGYt_dvLB89nrbrma8vAyDs-1x4aiF=w743-h697)
+![homefeo:(](https://scontent.fctg2-1.fna.fbcdn.net/v/t39.30808-6/273020680_1656804111349190_5501017662643940998_n.jpg?_nc_cat=102&ccb=1-5&_nc_sid=730e14&_nc_ohc=bf9H1F1wViwAX9JOQ_Y&_nc_ht=scontent.fctg2-1.fna&oh=00_AT8-1OO1-HgSqB_UvRRflCKI4YP8JH_AJGCEeOIzRYUHyQ&oe=61FCBF83)
 
 1.6. Diseñar un login utilizando los campos vistos en clase y agregar estilos para una buena apariencia.
 
-![login](https://lh3.googleusercontent.com/U5O2tSlWyDNNBo_NBxodkOoEckcURz7qkVj8x2Ucm8LtPm1i7zQXS0JqZtJ5dPplT-3KhKgWez7NrSDi1U9L=w743-h697)
+![login](https://scontent.fctg2-1.fna.fbcdn.net/v/t39.30808-6/273000776_1656804464682488_6400271281786185846_n.jpg?_nc_cat=110&ccb=1-5&_nc_sid=730e14&_nc_ohc=NTetEInV9dQAX_Kp_tN&_nc_ht=scontent.fctg2-1.fna&oh=00_AT-qy1WKSKMckjr5-7Mzw7A5-yU6Y1JSFPRdJNWy9aX0xA&oe=61FCF7CE)
 
 1.7. Utilizar al menos dos utilidades de css y tal como se vio en clase comentar estas en el código para identificarlas.
 
-![utilidadescss](https://lh3.googleusercontent.com/fcGrnMuPgKU-OqkpCLcyUnlM8EPWgEyBFWD2-RqSknyRFYzWfGKlpLBOIlUAL2n0FS8P5QJXxGlzP34XbLFP=w743-h697)
-![utilidad](https://lh3.googleusercontent.com/QwYg9YX_nv5XVwLVrL3uWJBszwNzXcTrI9QjVwnr2PRvR0QEoBytjTcp4A045ZBlpwtrtlNHAYI0yaZBUjku=w743-h697)
+![utilidadescss](https://scontent.fctg2-1.fna.fbcdn.net/v/t39.30808-6/272892814_1656805028015765_3071709324072367885_n.jpg?_nc_cat=111&ccb=1-5&_nc_sid=730e14&_nc_ohc=iJYtuIS1atIAX_cx4fa&tn=HDYWc24-Vpv0SNdm&_nc_ht=scontent.fctg2-1.fna&oh=00_AT887TgUrBlRixdTb0JzmhucNbpoeHa367l_J5lp954gdA&oe=61FDD92D)
+![utilidad](https://scontent.fctg2-1.fna.fbcdn.net/v/t39.30808-6/272863761_1656804921349109_3527060880008442860_n.jpg?_nc_cat=111&ccb=1-5&_nc_sid=730e14&_nc_ohc=xkH9cPRmXJsAX8jr7qG&_nc_ht=scontent.fctg2-1.fna&oh=00_AT9hkWoZNiRSLPto6IyV-Y1eiS8s443jA0kYyLTIE3hOcA&oe=61FCF656)
 
 2. Segunda Semana
 
