@@ -1,13 +1,11 @@
 1. Primera Semana
 
-![](/src/assets/images/logo.png)
-
 1.1. Modificar los estilos de los slides que creamos en clase para mejorar la interface de usuario.
 
 ![slide1](https://scontent.fctg2-1.fna.fbcdn.net/v/t39.30808-6/272991441_1656769111352690_7504552356376719631_n.jpg?_nc_cat=103&ccb=1-5&_nc_sid=730e14&_nc_ohc=xSNn_JSIFBIAX-v8gdu&_nc_ht=scontent.fctg2-1.fna&oh=00_AT_WyNeUrrzb7Gsogx0ahUoKaVt4hj4VByfpq6QvbEcZCQ&oe=61FDEECE)
-![slide2](https://lh5.googleusercontent.com/ARfhKZQqGT01__GgiReByikyiJq0Ed4eBaPS6_EaC-YpS64HUFlh3Gh-HwtdnM-6P-xBjshdoY_9M7l9aiRP=w1298-h697)
-![slide3](https://lh6.googleusercontent.com/BIcHFRjG6A-JU6rgVGj_LibIup6ULSgptseOSA6rM-MIMPmndsVM51ulpXY1TrMOOV-Rtxf7lRbn-wv2wSsY=w743-h697)
-![slide4](https://lh4.googleusercontent.com/TJ1tE1YbXgoXqaQRDSD23VAjkxKsL6bGet51L_ocuat7d8YgqApiy_65uHjTctSJsSTBOL_JpQhSt4ERlxFx=w743-h697)
+![slide2](https://scontent.fctg2-1.fna.fbcdn.net/v/t39.30808-6/272892960_1656769101352691_7916382407661920611_n.jpg?_nc_cat=104&ccb=1-5&_nc_sid=730e14&_nc_ohc=7EE54ecy-IIAX9kT_Vg&_nc_ht=scontent.fctg2-1.fna&oh=00_AT_jIc-rGvzD75AfpXe2_CbIjScfEjx9tCMudSR4nxKh4A&oe=61FE16D4)
+![slide3](https://scontent.fctg2-1.fna.fbcdn.net/v/t39.30808-6/272897298_1656769091352692_4646887424223232806_n.jpg?_nc_cat=110&ccb=1-5&_nc_sid=730e14&_nc_ohc=11-bxzBiEhkAX_bT9Zm&_nc_ht=scontent.fctg2-1.fna&oh=00_AT-ckurT9lUH5b5jjtg38St_I_2cZK-DdcxLmCUijQtGIg&oe=61FD3896)
+![slide4](https://scontent.fctg2-1.fna.fbcdn.net/v/t39.30808-6/272896003_1656769154686019_6982593893227201884_n.jpg?_nc_cat=100&ccb=1-5&_nc_sid=730e14&_nc_ohc=GGU_Kdo43doAX87fQzX&_nc_ht=scontent.fctg2-1.fna&oh=00_AT_fCZFhPR4YOllfJmzyGBxKVe6qIL5qDRtUJ4X3ROtFbg&oe=61FCB8EB)
 
 1.2. Utilizar variables creadas de css tal y como vimos en clase que se encuentran en la ruta de theme/variables.scss 
 
