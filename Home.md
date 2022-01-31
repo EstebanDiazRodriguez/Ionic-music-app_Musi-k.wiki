@@ -1,5 +1,7 @@
 1. Primera Semana
 
+![](/src/assets/images/logo.png)
+
 1.1. Modificar los estilos de los slides que creamos en clase para mejorar la interface de usuario.
 
 ![slide1](https://scontent.fctg2-1.fna.fbcdn.net/v/t39.30808-6/272991441_1656769111352690_7504552356376719631_n.jpg?_nc_cat=103&ccb=1-5&_nc_sid=730e14&_nc_ohc=xSNn_JSIFBIAX-v8gdu&_nc_ht=scontent.fctg2-1.fna&oh=00_AT_WyNeUrrzb7Gsogx0ahUoKaVt4hj4VByfpq6QvbEcZCQ&oe=61FDEECE)
