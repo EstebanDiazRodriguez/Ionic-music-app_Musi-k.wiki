@@ -14,12 +14,12 @@
 
 1.3. Crear nuestras propias variables de estilos en el archivos de variables.scss
 
-![variablecreada](https://lh3.googleusercontent.com/29f4gjvZbMw1M4-v2FHqB5YkCn9h_acKaZEiBMWJJ5y12ExJgcLWneHIOMjDB3SJN6XuMKyCQ7MJZPnfTeQA=w743-h697)
-![implementacion](https://lh6.googleusercontent.com/4dkm7SHNZmCGkMTZsYZ2mBpsVTazDHPNBZYAUMLArKjlnAfigcqDea3vI6yjBur8yVsIhV0iz8dZ2M7qlgi3=w743-h697)
+![variablecreada](https://scontent.fctg2-1.fna.fbcdn.net/v/t39.30808-6/272911570_1656803378015930_555097351916706726_n.jpg?_nc_cat=100&ccb=1-5&_nc_sid=730e14&_nc_ohc=1Y_jNZvj09EAX_N6Lnw&_nc_ht=scontent.fctg2-1.fna&oh=00_AT8CA4lOgDYo7XTiyhRL2n8xtbqbMNROtB9cbGMSWcyBSQ&oe=61FD02C1)
+![implementacion](https://scontent.fctg2-1.fna.fbcdn.net/v/t39.30808-6/273202818_1656803391349262_3900432733984991254_n.jpg?_nc_cat=109&ccb=1-5&_nc_sid=730e14&_nc_ohc=Iziv75oURE0AX9Rz5M0&tn=HDYWc24-Vpv0SNdm&_nc_ht=scontent.fctg2-1.fna&oh=00_AT_2q1pMY14hYidYVRtvjtidvbMRKJBKZw3mRDLVRXR_LA&oe=61FE3D82)
 
 1.4. Agregar un cuarto slide utilizando el método visto en clase de Slides dinámicos
 
-![slide4](https://lh5.googleusercontent.com/Q7YSw68T-728G5y1FRR3ZU2-n_fS5eiNUpCxzKoTNLoxLj5eeHpvE6DEabiJIP0J_WpP3Y0tN8V9dyxddijq=w743-h697)
+![slide4](https://scontent.fctg2-1.fna.fbcdn.net/v/t39.30808-6/272896003_1656769154686019_6982593893227201884_n.jpg?_nc_cat=100&ccb=1-5&_nc_sid=730e14&_nc_ohc=GGU_Kdo43doAX87fQzX&_nc_ht=scontent.fctg2-1.fna&oh=00_AT_fCZFhPR4YOllfJmzyGBxKVe6qIL5qDRtUJ4X3ROtFbg&oe=61FCB8EB)
 
 1.5. Modificar los estilos de nuestra pagina de home, mejorando la apariencia y experiencia de usuario.
 
