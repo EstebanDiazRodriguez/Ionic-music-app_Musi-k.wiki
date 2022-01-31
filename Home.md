@@ -2,7 +2,7 @@
 
 1.1. Modificar los estilos de los slides que creamos en clase para mejorar la interface de usuario.
 
-![slide1](https://lh4.googleusercontent.com/rNLaOzvDp-lz2SUGBo3LZP56tgee7HiL4-II50O3L1zU1FlK0lX4Eboc03LQfFwNaFlxzfNCdB4HcJUv8qUW=w1298-h697)
+![slide1](https://scontent.fctg2-1.fna.fbcdn.net/v/t39.30808-6/272991441_1656769111352690_7504552356376719631_n.jpg?_nc_cat=103&ccb=1-5&_nc_sid=730e14&_nc_ohc=xSNn_JSIFBIAX-v8gdu&_nc_ht=scontent.fctg2-1.fna&oh=00_AT_WyNeUrrzb7Gsogx0ahUoKaVt4hj4VByfpq6QvbEcZCQ&oe=61FDEECE)
 ![slide2](https://lh5.googleusercontent.com/ARfhKZQqGT01__GgiReByikyiJq0Ed4eBaPS6_EaC-YpS64HUFlh3Gh-HwtdnM-6P-xBjshdoY_9M7l9aiRP=w1298-h697)
 ![slide3](https://lh6.googleusercontent.com/BIcHFRjG6A-JU6rgVGj_LibIup6ULSgptseOSA6rM-MIMPmndsVM51ulpXY1TrMOOV-Rtxf7lRbn-wv2wSsY=w743-h697)
 ![slide4](https://lh4.googleusercontent.com/TJ1tE1YbXgoXqaQRDSD23VAjkxKsL6bGet51L_ocuat7d8YgqApiy_65uHjTctSJsSTBOL_JpQhSt4ERlxFx=w743-h697)
