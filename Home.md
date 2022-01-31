@@ -9,8 +9,8 @@
 
 1.2. Utilizar variables creadas de css tal y como vimos en clase que se encuentran en la ruta de theme/variables.scss 
 
-![variablescss](https://lh4.googleusercontent.com/057-N3VvIQ2kz39P1VUX8vKiFpkDtXN7w0pDWrLwAS9OnMYHocYD5kZCmqewXNCYbS9WovuFxq85AFlZXay2=w743-h697)
-![variablecss](https://lh3.googleusercontent.com/ZJn2hONgGxa2ybRQubDVa9ftK76PFPWmxNEerwTJVhbFfSSuMCEGJGH5cmZvGNQMxVTwf0s99ZuToq3OxNPI=w743-h697)
+![variablescss](https://scontent.fctg2-1.fna.fbcdn.net/v/t39.30808-6/272987224_1656802761349325_6237582831533800190_n.jpg?_nc_cat=111&ccb=1-5&_nc_sid=730e14&_nc_ohc=1C7H62G1HIIAX-Pe_hV&_nc_ht=scontent.fctg2-1.fna&oh=00_AT9uZBwgKpHM3G8WeVGjQZbWfgrbR2fKa5ypSKpr_li1sQ&oe=61FCFB87)
+![variablecss](https://scontent.fctg2-1.fna.fbcdn.net/v/t39.30808-6/272954775_1656802771349324_1764016969876046344_n.jpg?_nc_cat=102&ccb=1-5&_nc_sid=730e14&_nc_ohc=mlWBNEu--_QAX8zBuL1&tn=HDYWc24-Vpv0SNdm&_nc_ht=scontent.fctg2-1.fna&oh=00_AT9VOKcANKz6arQ_kT33e-GGWmvriVp1N4jrZVZnPV8Snw&oe=61FD7DEE)
 
 1.3. Crear nuestras propias variables de estilos en el archivos de variables.scss
 
